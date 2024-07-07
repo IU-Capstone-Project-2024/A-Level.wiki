@@ -765,7 +765,9 @@ Example response body:
     "year": 2019,
     "document_id": "668aa8733224d0b12a41af07",
     "page": 3
-}```
+}
+
+```
 
 
 
@@ -793,7 +795,9 @@ Example response body:
     "year": 2019,
     "document_id": "668aa8733224d0b12a41af07",
     "page": 3
-}```
+}
+
+```
 
 
 ### Endpoint 15: `/task/{task_id}/predict`
@@ -820,5 +824,7 @@ Example response body:
     "year": 2019,
     "document_id": "668aa8733224d0b12a41af07",
     "page": 3
-}```
+}
+
+```
 
